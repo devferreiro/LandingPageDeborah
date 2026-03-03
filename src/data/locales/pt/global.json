@@ -1,0 +1,29 @@
+{
+  "companyName": "TactiT",
+  "whatsapp": {
+    "number": "5562",
+    "message": "Olá, gostaria de saber mais sobre as soluções táticas da TactIT!"
+  },
+  "socialLinks": {
+    "instagram": "https://instagram.com/tactit",
+    "linkedin": "https://linkedin.com/company/tactit"
+  },
+  "navigation": [
+    {
+      "label": "Início",
+      "path": "/"
+    },
+    {
+      "label": "Serviços",
+      "path": "/#servicos"
+    },
+    {
+      "label": "Portfólio",
+      "path": "/#portfolio"
+    },
+    {
+      "label": "Sobre Nós",
+      "path": "/#sobre"
+    }
+  ]
+}

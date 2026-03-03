@@ -1,0 +1,57 @@
+{
+    "hero": {
+        "badge": "Innovation & Performance",
+        "title": "Tactical IT for Real Results",
+        "subtitle": "Bespoke software focused on efficiency and scalability. We transform complex requirements into elegant digital realities.",
+        "ctaText": "Talk to an Expert",
+        "secondaryCtaText": "View Portfolio",
+        "badgeStatus": "Now accepting new projects"
+    },
+    "services": {
+        "sectionBadge": "Tactical Capabilities",
+        "title": "Our Custom Solutions",
+        "items": [
+            {
+                "title": "High-Performance Landing Pages",
+                "description": "Optimized for lightning speed and conversion using modern frameworks like Next.js.",
+                "icon": "Zap"
+            },
+            {
+                "title": "Scalable WebApps",
+                "description": "Modular ecosystems using Node.js and Docker to solve unique business problems.",
+                "icon": "Terminal"
+            },
+            {
+                "title": "Digital Strategy & UI/UX",
+                "description": "Sophisticated and functional design focused on user journey and brand reliability.",
+                "icon": "Layout"
+            }
+        ]
+    },
+    "portfolio": {
+        "title": "Success Stories",
+        "subtitle": "A sneak peek at our recent tactical deployments.",
+        "viewAllText": "View all projects",
+        "items": [
+            {
+                "title": "Nexus Analytics Dashboard",
+                "category": "SaaS / Fintech",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAY0yXT6aFdhmDNPEfgP10rHxblLNxV7a3-HVMh6FdaFWxintGOI-M0r4IYXF2Itfe8GXyqnVTta9LXBIXqsQ3-zFIPCuevxuEIC2p8t0HD6lcBrgNGudooEOGoLWmWUiZfsxDHF3FYQA6XtOUig5zCPdYnrSqhvB72P8wzvegV026u96DmLEH3EBtUxqfIl5lsupjPRt13NSFBfzXb9k-OWFiDQ5DzoE0TeyRaAYCN-h-VtcbXzJfJmjcd3YcEwvWAxpKDn4hgW1A"
+            },
+            {
+                "title": "Lumina Real Estate Platform",
+                "category": "PropTech / Web App",
+                "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDeYJoWFI-uzXFJk2kIdg2sMKHcN5mnMnUaLG_NIlb5PuKY_pDBZP9iGFhM26KqqpfsGzwM5uqMNosl4gqIqadnVOotrlYgAFptveLKXzoYRQDcMP18zBvfnejFuzNCCJ2fHeZha2zzWh0ay4819xS4jIcVw8QlRluQB7kCppf5Nc9iyCGuDkKgrag9OfiDErvHy7Y2UJ3jCBN-Kvyeopq7VuF-uW7LQ0E9aetM9UrC_MGQZgF-v1z9796bU5myT0C-dU7-RmiDHmY"
+            }
+        ]
+    },
+    "faq": {
+        "title": "Frequently Asked Questions",
+        "items": [
+            {
+                "question": "What does hosting on the Tactical Stack mean?",
+                "answer": "We use isolated Hostinger VPS with multi-stage Docker, ensuring minimal RAM usage and high web request capacity with local restriction."
+            }
+        ]
+    }
+}

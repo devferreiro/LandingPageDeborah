@@ -1,0 +1,16 @@
+services:
+  app-tactit:
+    build: .
+    ports:
+      - "3000:80"
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: '0.30'
+    restart: always
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost" ]
+      interval: 1m
+      timeout: 10s
+      retries: 3
